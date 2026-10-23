@@ -13,8 +13,8 @@
 ---
 
 ### Reference Guides
-- **[90.-EF-Core-State-and-Concurrency](/mustbebuilt/razor-lab3-cruding/wiki/90.-EF-Core-State-and-Concurrency.md)**
-- **[91.-CRUD-Cheat-Sheet](/mustbebuilt/razor-lab3-cruding/wiki/91.-CRUD-Cheat-Sheet.md)**
+- **[[90.-EF-Core-State-and-Concurrency|EF Core State & Concurrency]]**
+- **[[91.-CRUD-Cheat-Sheet|CRUD Operations Cheat Sheet]]**
 
 ---
 
