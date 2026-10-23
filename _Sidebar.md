@@ -13,8 +13,8 @@
 ---
 
 ### Reference Guides
-- **[[90.-EF-Core-State-and-Concurrency|EF Core State & Concurrency]]**
-- **[[91.-CRUD-Cheat-Sheet|CRUD Operations Cheat Sheet]]**
+- **[[90.-EF-Core-State-and-Concurrency|90.-EF-Core-State-and-Concurrency]]**
+- **[[91.-CRUD-Cheat-Sheet|91.-CRUD-Cheat-Sheet]]**
 
 ---
 
